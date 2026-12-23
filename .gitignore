@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+data/samples.json
+*results*.json
+*run*.log
+live.json
+rapport*.md
+.DS_Store
